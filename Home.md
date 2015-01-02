@@ -16,6 +16,6 @@ All programs expect as first parameter a file name in the fortune format. I have
 
 + Pascal - Created using Free Pascal
 + C      - Created in Notepad++ and Coding Ground (while I was waiting for Visual Studio to install)
-+ Node.JS - Created in Notepad++. The current version is synchronous (which is not the Node.JS way!).
++ Node.JS - Created in Notepad++. Two versions - a synchronous one writing to console, and a asynchronous web-server.
 + Java   - Created in Eclipse
 
